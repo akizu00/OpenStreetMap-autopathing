@@ -1,0 +1,21 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# VSCode
+.vscode/
+
+# Data / outputs (adjust if you want to track some of these)
+data/
+*.osm
+*.pbf
+
+# Generated / large artifacts
+*.geojson
+*.json
+*.jsonl
+*.html
+EOF
